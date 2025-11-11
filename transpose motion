@@ -9,7 +9,7 @@ int main()
     {
         for(j=0;j<r;j++)
     {
-        scanf("%d,&a[i][j]");
+        scanf("%d",&a[i][j]);
     
     }
 
@@ -19,7 +19,7 @@ printf("transpose motion is\n");
     {
         for(j=0;j<c;j++)
         {
-            printf("%d",a[i][j]);
+            printf("%d",a[j][i]);
         }
         printf("\n");
     }
